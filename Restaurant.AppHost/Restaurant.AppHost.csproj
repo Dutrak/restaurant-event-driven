@@ -1,0 +1,22 @@
+﻿<Project Sdk="Aspire.AppHost.Sdk/13.1.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>f8f5408c-e80d-4221-a976-25ee7e88afbd</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.1.1" />
+    <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="13.1.1" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Restaurant.Services.Order.\Restaurant.Services.Order.csproj" />
+		<ProjectReference Include="..\Restaurant.Services.Menu\Restaurant.Services.Menu.csproj" />
+		<ProjectReference Include="..\Restaurant.Services.Analytics\Restaurant.Services.Analytics.csproj" />
+	</ItemGroup>
+
+</Project>
