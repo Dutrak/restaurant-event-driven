@@ -1,8 +1,5 @@
 <Solution>
+  <Project Path="Restaurant.API/Restaurant.API.csproj" Id="61acda9f-55a4-4e5e-9193-59f38cec8dc6" />
   <Project Path="Restaurant.AppHost/Restaurant.AppHost.csproj" />
   <Project Path="Restaurant.ServiceDefaults/Restaurant.ServiceDefaults.csproj" />
-  <Project Path="Restaurant.Services.Analytics/Restaurant.Services.Analytics.csproj" />
-  <Project Path="Restaurant.Services.Menu/Restaurant.Services.Menu.csproj" />
-  <Project Path="Restaurant.Services.Order/Restaurant.Services.Order.csproj" />
-  <Project Path="Restaurant.Shared.Contracts/Restaurant.Shared.Contracts.csproj" />
 </Solution>

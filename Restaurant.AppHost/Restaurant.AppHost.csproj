@@ -14,9 +14,7 @@
   </ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\Restaurant.Services.Order.\Restaurant.Services.Order.csproj" />
-		<ProjectReference Include="..\Restaurant.Services.Menu\Restaurant.Services.Menu.csproj" />
-		<ProjectReference Include="..\Restaurant.Services.Analytics\Restaurant.Services.Analytics.csproj" />
+		<ProjectReference Include="../Restaurant.API/Restaurant.API.csproj" />
 	</ItemGroup>
 
 </Project>
