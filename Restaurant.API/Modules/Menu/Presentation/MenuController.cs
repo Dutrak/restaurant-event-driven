@@ -15,6 +15,7 @@ public sealed class MenuController(MenuDbContext dbContext) : ControllerBase {
         var categories = await dbContext.Categories
             .AsNoTracking()
             .Where(c => c.IsActive)
+            .Where(c => c.Products.Any(p => p.IsAvailable))
             .OrderBy(c => c.DisplayOrder)
             .Select(c => new CustomerCategoryResponse(
                 c.Id,
@@ -26,7 +27,6 @@ public sealed class MenuController(MenuDbContext dbContext) : ControllerBase {
                     .Select(p => new CustomerProductResponse(p.Id, p.Name, p.Description, p.Price))
                     .ToList()
             ))
-            .Where(c => c.Products.Count > 0)
             .ToListAsync(cancellationToken);
 
         return Ok(new CustomerMenuResponse(categories));
